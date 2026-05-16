@@ -1,0 +1,8 @@
+{
+  "name": "Obsidian Foundry Noir Portfolio",
+  "description": "A high-performance Cyber-Noir portfolio for Web3 enthusiasts, featuring industrial brutalist design and motion-driven interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
